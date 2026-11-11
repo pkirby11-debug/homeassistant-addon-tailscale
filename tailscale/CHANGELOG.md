@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.28.1.26 (forked)
+
+- Update tailscale/tailscale to v1.104.6
+
 ## 0.28.1.25 (forked)
 
 - Update tailscale/tailscale to v1.104.5
