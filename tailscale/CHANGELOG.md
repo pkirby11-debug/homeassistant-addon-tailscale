@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.28.1.29 (forked)
+
+- Refresh Alpine package pins: nginx 1.30.7-r0 -> 1.30.8-r0
+
 ## 0.28.1.28 (forked)
 
 - Refresh Alpine package pins: nginx 1.30.6-r0 -> 1.30.7-r0
