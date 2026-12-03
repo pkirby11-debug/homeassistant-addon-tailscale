@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.28.1.31 (forked)
+
+- Update tailscale/tailscale to v1.106.3
+
 ## 0.28.1.30 (forked)
 
 - Refresh Alpine package pins: nginx 1.30.8-r0 -> 1.30.8-r1
